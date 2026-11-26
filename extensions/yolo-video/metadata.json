@@ -1,0 +1,21 @@
+{
+  "id": "yolo-video",
+  "name": "Yolo Video",
+  "version": "2.14.0",
+  "description": "Real-time video stream object detection with YOLOv11, RTSP/camera support, ROI analytics, line crossing, smart capture rules, and MJPEG streaming",
+  "author": "NeoMind Team",
+  "license": "Apache-2.0",
+  "type": "native",
+  "categories": [
+    "ai",
+    "vision",
+    "detection"
+  ],
+  "homepage": "https://github.com/camthink-ai/NeoMind-Extensions/tree/main/extensions/yolo-video",
+  "frontend": {
+    "components": [
+      "YoloVideoDisplay"
+    ],
+    "entrypoint": "yolo-video-components.umd.cjs"
+  }
+}

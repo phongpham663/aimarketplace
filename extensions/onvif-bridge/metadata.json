@@ -1,0 +1,13 @@
+{
+  "id": "onvif-bridge",
+  "name": "Onvif Bridge",
+  "version": "2.14.0",
+  "description": "ONVIF camera bridge for discovering IP cameras, finding RTSP streams and controlling PTZ",
+  "author": "NeoMind Team",
+  "license": "Apache-2.0",
+  "type": "native",
+  "categories": [
+    "utility"
+  ],
+  "homepage": "https://github.com/camthink-ai/NeoMind-Extensions/tree/main/extensions/onvif-bridge"
+}

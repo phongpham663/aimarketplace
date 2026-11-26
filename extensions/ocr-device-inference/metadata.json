@@ -1,0 +1,21 @@
+{
+  "id": "ocr-device-inference",
+  "name": "Ocr Device Inference",
+  "version": "2.14.0",
+  "description": "Automatic OCR text recognition bound to device image streams with SVTR model, bounding box drawing, and real-time metric output",
+  "author": "NeoMind Team",
+  "license": "Apache-2.0",
+  "type": "native",
+  "categories": [
+    "ai",
+    "computer-vision",
+    "device-integration"
+  ],
+  "homepage": "https://github.com/camthink-ai/NeoMind-Extensions/tree/main/extensions/ocr-device-inference",
+  "frontend": {
+    "components": [
+      "OcrDeviceCard"
+    ],
+    "entrypoint": "ocr-device-inference-components.umd.cjs"
+  }
+}

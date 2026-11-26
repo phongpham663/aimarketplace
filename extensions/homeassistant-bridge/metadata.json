@@ -1,0 +1,13 @@
+{
+  "id": "homeassistant-bridge",
+  "name": "Homeassistant Bridge",
+  "version": "2.14.0",
+  "description": "Import Home Assistant entities as HeraMind devices",
+  "author": "NeoMind Team",
+  "license": "Apache-2.0",
+  "type": "native",
+  "categories": [
+    "utility"
+  ],
+  "homepage": "https://github.com/camthink-ai/NeoMind-Extensions/tree/main/extensions/homeassistant-bridge"
+}

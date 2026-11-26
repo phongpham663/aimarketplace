@@ -1,0 +1,13 @@
+{
+  "id": "bacnet-bridge",
+  "name": "Bacnet Bridge",
+  "version": "2.14.0",
+  "description": "BACnet/IP bridge for discovering building automation devices, reading sensors and writing controls",
+  "author": "NeoMind Team",
+  "license": "Apache-2.0",
+  "type": "native",
+  "categories": [
+    "utility"
+  ],
+  "homepage": "https://github.com/camthink-ai/NeoMind-Extensions/tree/main/extensions/bacnet-bridge"
+}

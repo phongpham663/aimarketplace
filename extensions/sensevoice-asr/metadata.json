@@ -1,0 +1,13 @@
+{
+  "id": "sensevoice-asr",
+  "name": "Sensevoice Asr",
+  "version": "2.14.0",
+  "description": "SenseVoice-Small ASR extension (Mandarin/English/Japanese/Korean/Cantonese) via sherpa-onnx ONNX CPU backend",
+  "author": "NeoMind Team",
+  "license": "Apache-2.0",
+  "type": "native",
+  "categories": [
+    "utility"
+  ],
+  "homepage": "https://github.com/camthink-ai/NeoMind-Extensions/tree/main/extensions/sensevoice-asr"
+}

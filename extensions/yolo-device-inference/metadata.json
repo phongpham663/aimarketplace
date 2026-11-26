@@ -1,0 +1,21 @@
+{
+  "id": "yolo-device-inference",
+  "name": "Yolo Device Inference",
+  "version": "2.14.0",
+  "description": "Automatic YOLOv11 object detection bound to device image streams with ROI monitoring, line crossing analytics, and annotated output",
+  "author": "NeoMind Team",
+  "license": "Apache-2.0",
+  "type": "native",
+  "categories": [
+    "ai",
+    "vision",
+    "detection"
+  ],
+  "homepage": "https://github.com/camthink-ai/NeoMind-Extensions/tree/main/extensions/yolo-device-inference",
+  "frontend": {
+    "components": [
+      "DeviceInferenceCard"
+    ],
+    "entrypoint": "yolo-device-inference-components.umd.cjs"
+  }
+}

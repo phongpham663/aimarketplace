@@ -1,0 +1,20 @@
+{
+  "id": "weather-forecast",
+  "name": "Weather Forecast",
+  "version": "2.14.1",
+  "description": "Current weather for multiple cities using Open-Meteo, with metrics for dashboards",
+  "author": "NeoMind Team",
+  "license": "Apache-2.0",
+  "type": "native",
+  "categories": [
+    "weather"
+  ],
+  "homepage": "https://github.com/camthink-ai/NeoMind-Extensions/tree/main/extensions/weather-forecast",
+  "frontend": {
+    "components": [
+      "WeatherCard"
+    ],
+    "entrypoint": "weather-forecast-components.umd.cjs"
+  },
+  "repository": "https://github.com/camthink-ai/NeoMind-Extensions"
+}

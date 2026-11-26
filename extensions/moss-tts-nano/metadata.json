@@ -1,0 +1,13 @@
+{
+  "id": "moss-tts-nano",
+  "name": "Moss Tts Nano",
+  "version": "2.14.0",
+  "description": "MOSS-TTS-Nano voice cloning TTS extension (speak on host audio device + synthesize wav)",
+  "author": "NeoMind Team",
+  "license": "Apache-2.0",
+  "type": "native",
+  "categories": [
+    "utility"
+  ],
+  "homepage": "https://github.com/camthink-ai/NeoMind-Extensions/tree/main/extensions/moss-tts-nano"
+}

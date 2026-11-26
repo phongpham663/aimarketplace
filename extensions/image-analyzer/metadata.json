@@ -1,0 +1,21 @@
+{
+  "id": "image-analyzer",
+  "name": "Image Analyzer",
+  "version": "2.14.0",
+  "description": "Standalone image object detection using YOLOv11 with ONNX Runtime, CoreML/CUDA acceleration, and annotated bounding box visualization",
+  "author": "NeoMind Team",
+  "license": "Apache-2.0",
+  "type": "native",
+  "categories": [
+    "ai",
+    "vision",
+    "detection"
+  ],
+  "homepage": "https://github.com/camthink-ai/NeoMind-Extensions/tree/main/extensions/image-analyzer",
+  "frontend": {
+    "components": [
+      "ImageAnalyzer"
+    ],
+    "entrypoint": "image-analyzer-components.umd.cjs"
+  }
+}

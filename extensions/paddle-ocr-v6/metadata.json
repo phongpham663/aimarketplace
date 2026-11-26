@@ -1,0 +1,21 @@
+{
+  "id": "paddle-ocr-v6",
+  "name": "Paddle Ocr V6",
+  "version": "2.14.0",
+  "description": "PP-OCRv6 native ONNX inference extension with multi-tier model support (tiny/small/medium)",
+  "author": "NeoMind Team",
+  "license": "Apache-2.0",
+  "type": "native",
+  "categories": [
+    "ai",
+    "computer-vision",
+    "device-integration"
+  ],
+  "homepage": "https://github.com/camthink-ai/NeoMind-Extensions/tree/main/extensions/paddle-ocr-v6",
+  "frontend": {
+    "components": [
+      "PaddleOcrV6Card"
+    ],
+    "entrypoint": "paddle-ocr-v6-components.umd.cjs"
+  }
+}

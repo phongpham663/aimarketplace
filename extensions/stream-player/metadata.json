@@ -1,0 +1,19 @@
+{
+  "id": "stream-player",
+  "name": "Stream Player",
+  "version": "2.14.0",
+  "description": "Universal video player supporting RTSP, RTMP, HLS, local files via FFmpeg transcoding and JSMpeg canvas rendering",
+  "author": "NeoMind Team",
+  "license": "Apache-2.0",
+  "type": "native",
+  "categories": [
+    "utility"
+  ],
+  "homepage": "https://github.com/camthink-ai/NeoMind-Extensions/tree/main/extensions/stream-player",
+  "frontend": {
+    "components": [
+      "StreamPlayerCard"
+    ],
+    "entrypoint": "stream-player-components.umd.cjs"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "opcua-bridge",
+  "name": "Opcua Bridge",
+  "version": "2.14.0",
+  "description": "OPC UA bridge for connecting to servers, browsing nodes and subscribing to data changes",
+  "author": "NeoMind Team",
+  "license": "Apache-2.0",
+  "type": "native",
+  "categories": [
+    "utility"
+  ],
+  "homepage": "https://github.com/camthink-ai/NeoMind-Extensions/tree/main/extensions/opcua-bridge"
+}

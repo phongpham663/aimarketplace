@@ -1,0 +1,23 @@
+[package]
+name = "{{EXTENSION_ID}}"
+version = "{{EXTENSION_VERSION}}"
+edition = "2021"
+authors = ["{{EXTENSION_AUTHOR}}"]
+license = "{{EXTENSION_LICENSE}}"
+description = "{{EXTENSION_DESCRIPTION}}"
+
+[package.metadata.heramind]
+name = "{{EXTENSION_DISPLAY_NAME}}"
+type = "{{EXTENSION_TYPE}}"
+
+[lib]
+name = "neomind_extension_{{EXTENSION_NAME_UNDERSCORED}}"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# Published NeoMind ABI 3 compatibility dependency, not a HeraMind SDK.
+neomind-extension-sdk = "=0.8.0"
+serde_json = { version = "1.0", features = ["preserve_order"] }
+async-trait = "0.1"
+chrono = "0.4"
+tokio = { version = "1", features = ["rt-multi-thread", "sync", "macros"] }

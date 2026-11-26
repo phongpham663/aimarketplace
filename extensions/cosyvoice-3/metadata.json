@@ -1,0 +1,13 @@
+{
+  "id": "cosyvoice-3",
+  "name": "Cosyvoice 3",
+  "version": "2.14.0",
+  "description": "CosyVoice 3 (Fun-CosyVoice3-0.5B) streaming TTS extension — speak on host audio + synthesize wav",
+  "author": "NeoMind Team",
+  "license": "Apache-2.0",
+  "type": "native",
+  "categories": [
+    "utility"
+  ],
+  "homepage": "https://github.com/camthink-ai/NeoMind-Extensions/tree/main/extensions/cosyvoice-3"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "locate-anything",
+  "name": "Locate Anything",
+  "version": "2.14.0",
+  "description": "LocateAnything visual grounding extension - AI skill for object detection, phrase grounding, OCR, GUI grounding, and pointing via LocateAnything-3B model",
+  "author": "NeoMind Team",
+  "license": "Apache-2.0",
+  "type": "native",
+  "categories": [
+    "utility"
+  ],
+  "homepage": "https://github.com/camthink-ai/NeoMind-Extensions/tree/main/extensions/locate-anything",
+  "frontend": {
+    "components": [
+      "LocateCard"
+    ],
+    "entrypoint": "locate-anything-components.umd.cjs"
+  }
+}

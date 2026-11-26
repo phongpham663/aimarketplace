@@ -1,0 +1,29 @@
+{
+  "id": "gym-tracker",
+  "name": "Gym Tracker",
+  "version": "2.14.0",
+  "description": "Smart-gym extension: NE503 person-tracking ingestion, live state, ROI equipment zones, member identity, pose-based rep counting, session reporting",
+  "author": "NeoMind Team",
+  "license": "Apache-2.0",
+  "type": "native",
+  "categories": [
+    "utility"
+  ],
+  "homepage": "https://github.com/camthink-ai/NeoMind-Extensions/tree/main/extensions/gym-tracker",
+  "frontend": {
+    "components": [
+      "GymLiveState",
+      "GymEquipmentGrid",
+      "GymTrafficChart",
+      "GymWorkoutSummary",
+      "GymVideoOverlay",
+      "GymEquipmentRank",
+      "GymMemberReport",
+      "GymAlerts",
+      "GymDoorFlow",
+      "GymTrailsCard",
+      "GymHeatCard"
+    ],
+    "entrypoint": "gym-tracker-components.umd.cjs"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "uink-rms-bridge",
+  "name": "Uink Rms Bridge",
+  "version": "2.14.0",
+  "description": "Bridge extension for Uink-RMS e-paper displays, providing device registration, telemetry collection, and image push capabilities",
+  "author": "NeoMind Team",
+  "license": "Apache-2.0",
+  "type": "native",
+  "categories": [
+    "utility"
+  ],
+  "homepage": "https://github.com/camthink-ai/NeoMind-Extensions/tree/main/extensions/uink-rms-bridge",
+  "frontend": {
+    "components": [
+      "DisplayEditorCard"
+    ],
+    "entrypoint": "uink-rms-bridge-components.umd.cjs"
+  }
+}

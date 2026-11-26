@@ -1,0 +1,21 @@
+{
+  "id": "paddle-ocr-vl",
+  "name": "PaddleOCR-VL",
+  "version": "2.14.1",
+  "description": "PaddleOCR-VL bridge extension — high-accuracy multilingual OCR, table recognition, and key information extraction via a remote PaddleOCR-VL inference service",
+  "author": "NeoMind Team",
+  "license": "Apache-2.0",
+  "type": "native",
+  "categories": [
+    "ai",
+    "computer-vision",
+    "device-integration"
+  ],
+  "homepage": "https://github.com/camthink-ai/NeoMind-Extensions/tree/main/extensions/paddle-ocr-vl",
+  "frontend": {
+    "components": [
+      "PaddleOcrCard"
+    ],
+    "entrypoint": "paddle-ocr-vl-components.umd.cjs"
+  }
+}

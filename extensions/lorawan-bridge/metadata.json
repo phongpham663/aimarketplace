@@ -1,0 +1,13 @@
+{
+  "id": "lorawan-bridge",
+  "name": "Lorawan Bridge",
+  "version": "2.14.0",
+  "description": "LoRaWAN bridge for connecting and discovering ChirpStack and TTN sensors",
+  "author": "NeoMind Team",
+  "license": "Apache-2.0",
+  "type": "native",
+  "categories": [
+    "utility"
+  ],
+  "homepage": "https://github.com/camthink-ai/NeoMind-Extensions/tree/main/extensions/lorawan-bridge"
+}
